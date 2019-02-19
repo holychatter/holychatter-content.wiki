@@ -3,4 +3,4 @@ Vous devez d'abord aller dans la page de gestion du contenu, disponible en cliqu
 ![sss](https://holychatter.com/doc/voir_le_contenu.png)
 
 Puis vous devez vous identifier.<br/>
-[[fr] Créer un compte](https://github.com/holychatter/holychatter-content/wiki)
+[[fr] Créer un compte](https://github.com/holychatter/holychatter-content/wiki/%5Bfr%5D-Cr%C3%A9er-un-compte)
