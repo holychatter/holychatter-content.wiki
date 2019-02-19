@@ -22,4 +22,4 @@ A ce stade vous pouvez **ajouter votre texte**.
 * Remplissez le champs **Information** avec le texte que vous voulez que l'agent conversationnel prenne en considération. Il pourra s'en servir pour répondre à des questions par exemple ou parce que une des phrases du champs "Déclencheurs" à été écrite par l'utilisateur. Si vous voulez que le texte soit restitué tel quel sans reformulation, vous devez l'écrire entre guillemets. L'agent conversationnel ne va pas essayer de comprendre le texte ou la partie du texte qui est entre guillemets.
 
 Ci-dessous un exemple avec une phrase à comprendre par l'agent conversationnel :<br/>
-![](https://holychatter.com/doc/phrase_a_comprendre.png)
+![](https://holychatter.com/doc/ex_phrase_a_comprendre.png)
