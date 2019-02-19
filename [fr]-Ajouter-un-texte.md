@@ -1,2 +1,5 @@
-Pour ajouter une information textuelle qui sera réutilisée par l'agent Holy Chatter.
-Vous devez d'abord aller dans la page de gestion du contenu.
+Pour ajouter une information textuelle qui sera réutilisée par l'agent Holy Chatter.<br/>
+Vous devez d'abord aller dans la page de gestion du contenu, disponible en cliquant sur le bouton "**Voir le contenu**".<br/>
+![sss](https://holychatter.com/doc/voir_le_contenu.png)
+
+Puis vous devez vous identifier.
