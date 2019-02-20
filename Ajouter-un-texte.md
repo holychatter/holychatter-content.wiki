@@ -4,7 +4,7 @@ Vous devez d'abord aller dans la page de gestion du contenu, disponible en cliqu
 
 Puis vous devez **vous identifier**.<br/>
 Si vous n'avez pas encore de compte suivez le tutoriel pour [créer un compte](https://github.com/holychatter/holychatter-content/wiki/Cr%C3%A9er-un-compte).<br/>
-Si vous en avez déjà un compte vous devez vous y [connecter](https://github.com/holychatter/holychatter-content/wiki/%5Bfr%5D-Se-connecter-%C3%A0-son-compte).
+Si vous en avez déjà un compte vous devez vous y [connecter](https://github.com/holychatter/holychatter-content/wiki/Se-connecter-%C3%A0-son-compte).
 
 Ensuite vous devez **aller sur un fichier de contenu**, 2 niveaux sous le dossier Ressources/.<br/>
 ![](https://holychatter.com/doc/fichier_de_conenu.png)
