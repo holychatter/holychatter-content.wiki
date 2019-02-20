@@ -1,7 +1,7 @@
 Pour créer un compte vous devez d'abord aller dans la page de gestion du contenu, disponible en cliquant sur le bouton **Voir le contenu** de la page d'accueil.<br/>
 ![](https://holychatter.com/doc/voir_le_contenu_bouton.png)
 
-* Puis cliquez sur l'icône des 3 barres verticales.
+* Puis cliquez sur l'icône des 3 barres verticales. 
 ![](https://holychatter.com/doc/three_vertical_lines.png)
 
 * Dans le menu déroulant cliquez sur **Se connecter**.
