@@ -23,3 +23,9 @@ A ce stade vous pouvez **ajouter votre texte**.
 
 Ci-dessous un exemple avec une phrase à comprendre par l'agent conversationnel :<br/>
 ![](https://holychatter.com/doc/ex_phrase_a_comprendre.png)
+
+Ci-dessous un exemple avec un texte qui n'est pas analysée par l'agent conversationnel mais qui peut être déclenché par si l'utilisateur dit une phrase particulière :<br/>
+![](https://holychatter.com/doc/ex_texte_avec_declencheurs.png)
+
+* Cliquez sur **Références** pour ajouter des références bibliques ou du catéchisme de l'église catholique en lien avec le texte.
+* Cliquez sur **Ajouter** pour valider et ajouter le texte.
