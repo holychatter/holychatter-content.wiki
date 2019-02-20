@@ -18,7 +18,7 @@ Une fenêtre va alors s'afficher. Sélectionnez **Information** pour le champ "T
 
 A ce stade vous pouvez **ajouter votre texte**.
 * Remplissez le champs **Nom** avec le titre que vous voudrez donner à la ressource. Ce champs ne sera pas pris en compte par l'agent conversationnel.
-* Remplissez le champs **Déclencheurs** en revenant à la ligne pour chaques phrases. Si l'utilisateur écrit une de ces phrases, l'agent conversationnel réagira avec le texte écrit dans le champs "Information" qui suit.
+* Remplissez le champs **Déclencheurs** en revenant à la ligne pour chaque phrase. Si l'utilisateur écrit une de ces phrases, l'agent conversationnel réagira avec le texte écrit dans le champs "Information" qui suit.
 * Remplissez le champs **Information** avec le texte que vous voulez que l'agent conversationnel prenne en considération. Il pourra s'en servir pour répondre à des questions par exemple ou parce que une des phrases du champs "Déclencheurs" à été écrite par l'utilisateur. Si vous voulez que le texte soit restitué tel quel sans reformulation, vous devez l'écrire entre guillemets. L'agent conversationnel ne va pas essayer de comprendre le texte ou la partie du texte qui est entre guillemets.
 
 Ci-dessous un exemple avec une phrase à comprendre par l'agent conversationnel :<br/>
