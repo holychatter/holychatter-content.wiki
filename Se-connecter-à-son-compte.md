@@ -5,4 +5,4 @@ Pour créer un compte vous devez d'abord aller dans la page de gestion du conten
 ![](https://holychatter.com/doc/three_vertical_lines.png)
 
 * Dans le menu déroulant cliquez sur **Se connecter**.
-* Puis dans la page qui s'affiche (qui est en anglais désolé), rentrez votre identifiant et mot de passe. Il est fortement conseillé de cocher **Remember me** sinon vous devrez vous reconnecter à chaque fois ! Puis cliquez sur le boutton **Login** est vous êtes connecté.
+* Puis dans la page qui s'affiche (qui est en anglais désolé), rentrez votre identifiant et votre mot de passe. Il est fortement conseillé de cocher **Remember me** sinon vous devrez vous reconnecter à chaque fois ! Puis cliquez sur le boutton **Login** est vous êtes connecté.
