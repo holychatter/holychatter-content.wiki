@@ -7,7 +7,7 @@ Pour créer un compte vous devez d'abord aller dans la page de gestion du conten
 * Dans le menu déroulant cliquez sur **Se connecter**.
 * Puis dans la page qui s'affiche (qui est en anglais désolé), cliquez sur **Register**. Rentrer tous les champs, puis cliquez sur le bouton **Register**.<br/>
 
-Une fois cela fait vous avez un compte, mais tant qu'un membre ne vous à pas validé vous ne pourrez pas encore modifier le contenu.
+Une fois cela fait vous aurez un compte, mais tant qu'un membre ne vous à pas validé vous ne pourrez pas encore modifier le contenu.
 Pour faire cette demande vous devez envoyer un mail à holychatter@gmail.com.
 
 
