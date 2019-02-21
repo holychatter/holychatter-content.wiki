@@ -35,5 +35,3 @@ Merci vous venez d'ajouter un texte !<br/>
 Mais ce n'est pas fini !<br/>
 Vous devez maintenant [vérifier que cet ajout n'a pas causé une regression](https://github.com/holychatter/holychatter-content/wiki/V%C3%A9rifier-qu'il-n'y-a-pas-de-r%C3%A9gressions).<br/>
 Puis nous vous invitons à [ajouter des tests en rapport avec le texte que vous venez d'ajouter](https://github.com/holychatter/holychatter-content/wiki/Ajouter-des-tests).
-
-
