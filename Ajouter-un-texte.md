@@ -29,6 +29,7 @@ Ci-dessous un exemple avec un texte qui n'est pas analysée par l'agent conversa
 
 * Cliquez sur **Références** pour ajouter des références bibliques ou du catéchisme de l'église catholique en lien avec le texte.
 * Cliquez sur **Ajouter** pour valider et ajouter le texte.
+<br/>
 
 Merci vous venez d'ajouter un texte !<br/>
 Mais ce n'est pas fini !<br/>
