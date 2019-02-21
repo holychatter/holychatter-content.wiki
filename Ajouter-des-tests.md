@@ -15,7 +15,7 @@ Ensuite cliquez sur l'icône qui représente un calepin.<br/>
 Puis dans la fenêtre qui s'affiche cliquez sur la croix.<br/>
 ![](https://holychatter.com/doc/add.png)
 
-Tapez le texte que vous voulez tester puis cliquez sur le bouton **Generate answer**.<br/>
+Tapez le texte que vous voulez tester puis cliquez sur le bouton **Voir la réponse**.<br/>
 Si le résultat vous convient, vous pouvez validez en cliquant sur **Ajouter** puis **Enregistrer**.<br/>
 
 Merci vous venez d'ajouter un nouveau test ! L'intérêt est que si plus tard la réponse à cette entrée change on sera au courant.
