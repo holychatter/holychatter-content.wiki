@@ -8,7 +8,7 @@ Si vous en avez déjà un compte vous devez vous y [connecter](https://github.co
 Cliquez sur l'icône des **tests** qui se trouve en bas à gauche<br/>
 ![](https://holychatter.com/doc/tests.png)
 
-Puis cliquez sur le bouton **Lancer les tests** et vérifiez qu'il s'affiche : "Bilan: **0** / \<nombre des tests\>".<br/>
+Puis cliquez sur le bouton **Lancer les tests** et vérifiez qu'il s'affiche "Bilan: **0** / \<nombre des tests\>" en dessous.<br/>
 0 étant le nombre de tests qui ont échoués.
 Si c'est le cas tout va bien, sinon envoyez un mail à holychatter@gmail.com.
 
