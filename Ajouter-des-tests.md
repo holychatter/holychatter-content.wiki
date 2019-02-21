@@ -16,5 +16,6 @@ Puis dans la fenêtre qui s'affiche cliquez sur la croix.<br/>
 ![](https://holychatter.com/doc/add.png)
 
 Tapez le texte que vous voulez tester puis cliquez sur le bouton **Generate answer**.<br/>
-Si le résultat vous convient, vous pouvez validez en cliquant sur **Ajouter** puis **Enregistrer**.
-Merci vous venez d'ajouter un nouveau test ! L'intérêt et que si plus tard la réponse cette entrée change on sera au courant.
+Si le résultat vous convient, vous pouvez validez en cliquant sur **Ajouter** puis **Enregistrer**.<br/>
+
+Merci vous venez d'ajouter un nouveau test ! L'intérêt est que si plus tard la réponse à cette entrée change on sera au courant.
