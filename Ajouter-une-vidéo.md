@@ -23,3 +23,9 @@ A ce stade vous pouvez **ajouter votre vidéo**.
 * Remplissez le champs **Description** par un texte qui décrit la vidéo. Employez le pronom "ce" pour faire référence à la vidéo. Par exemple, si c'est une vidéo qui décrit la vie de Xx, écrivez dans le champs Description : C'est la vie de Xx. Tout simplement. Vous pouvez écrire autant de phrases qui décrivent la vidéo que vous voulez.
 * Cliquez sur **Références** pour ajouter des références bibliques ou du catéchisme de l'église catholique en lien avec la vidéo.
 * Cliquez sur **Ajouter** pour valider et ajouter la vidéo.
+<br/>
+
+Merci vous venez d'ajouter une vidéo !<br/>
+Mais ce n'est pas fini !<br/>
+Vous devez maintenant [vérifier que cet ajout n'a pas causé une regression](https://github.com/holychatter/holychatter-content/wiki/V%C3%A9rifier-qu'il-n'y-a-pas-de-r%C3%A9gressions).<br/>
+Puis nous vous invitons à [ajouter des tests en rapport avec la vidéo que vous venez d'ajouter](https://github.com/holychatter/holychatter-content/wiki/Ajouter-des-tests).
