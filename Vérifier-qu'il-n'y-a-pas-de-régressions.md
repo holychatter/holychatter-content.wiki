@@ -10,5 +10,5 @@ Cliquez sur l'icône des **tests** qui se trouve en bas à gauche<br/>
 
 Puis cliquez sur le bouton **Lancer les tests** et vérifier qu'il s'affiche : "Bilan: **0** / \<nombre des tests\>".<br/>
 0 étant le nombre de tests qui ont échoués.
-Si c'est le cas tout va bien, sinon pas de panique envoyez simplement un mail à holychatter@gmail.com.
+Si c'est le cas tout va bien, sinon envoyez un mail à holychatter@gmail.com.
 
