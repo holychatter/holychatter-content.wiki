@@ -20,13 +20,6 @@ A ce stade vous pouvez **ajouter votre texte**.
 * Remplissez le champs **Nom** avec le titre que vous voudrez donner à la ressource. Ce champs ne sera pas pris en compte par l'agent conversationnel.
 * Remplissez le champs **Déclencheurs** en revenant à la ligne pour chaque phrase. Si l'utilisateur écrit une de ces phrases, l'agent conversationnel réagira avec le texte écrit dans le champs "Information" qui suit.
 * Remplissez le champs **Information** avec le texte que vous voulez que l'agent conversationnel prenne en considération. Il pourra s'en servir pour répondre à des questions ou pour réagir lorse qu'une des phrases du champs "Déclencheurs" a été écrite par l'utilisateur.
-
-Ci-dessous un exemple avec une phrase à comprendre par l'agent conversationnel :<br/>
-![](https://holychatter.com/doc/ex_phrase_a_comprendre.png)
-
-Ci-dessous un exemple avec un texte qui n'est pas analysée par l'agent conversationnel mais qui peut être déclenché par si l'utilisateur dit une phrase particulière :<br/>
-![](https://holychatter.com/doc/ex_texte_avec_declencheurs.png)
-
 * Cliquez sur **Références** pour ajouter des références bibliques ou du catéchisme de l'église catholique en lien avec le texte.
 * Cliquez sur **Ajouter** pour valider et ajouter le texte.
 <br/>
